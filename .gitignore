@@ -1,0 +1,19 @@
+# Kernel build artifacts
+*.o
+*.o.d
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+
+# Kernel build directories
+.tmp_versions/
+modules.order
+Module.symvers
+
+# DKMS build output
+dkms/
+
+.idea/
+
